@@ -4,21 +4,25 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="Fundamentals-of-C-Programming.vcxproj" Id="d516745a-0a9a-4f5d-b64c-352f31f6fb98" />
-  <Folder Name="/practika/practika06.11/">
-    <Project Path="practika\practika06.11\01.vcxproj" Id="a1061101-0001-4000-8000-000000000001" />
-    <Project Path="practika\practika06.11\02.vcxproj" Id="a1061102-0002-4000-8000-000000000002" />
-    <Project Path="practika\practika06.11\03.vcxproj" Id="a1061103-0003-4000-8000-000000000003" />
-    <Project Path="practika\practika06.11\04.vcxproj" Id="a1061104-0004-4000-8000-000000000004" DefaultStartup="true" />
-    <Project Path="practika\practika06.11\05.vcxproj" Id="a1061105-0005-4000-8000-000000000005" />
-    <Project Path="practika\practika06.11\06.vcxproj" Id="a1061106-0006-4000-8000-000000000006" />
-    <Project Path="practika\practika06.11\07.vcxproj" Id="a1061107-0007-4000-8000-000000000007" />
-    <Project Path="practika\practika06.11\08.vcxproj" Id="a1061108-0008-4000-8000-000000000008" />
-    <Project Path="practika\practika06.11\09.vcxproj" Id="a1061109-0009-4000-8000-000000000009" />
-    <Project Path="practika\practika06.11\10.vcxproj" Id="a1061110-0010-4000-8000-000000000010" />
-    <Project Path="practika\practika06.11\11.vcxproj" Id="a1061111-0011-4000-8000-000000000011" />
-    <Project Path="practika\practika06.11\12.vcxproj" Id="a1061112-0012-4000-8000-000000000012" />
+  <Folder Name="/practice/01-hello-cpp/">
+    <Project Path="practice\01-hello-cpp\01-hello-cpp.vcxproj" Id="a101c001-0001-4000-8000-000000000101" DefaultStartup="true" />
   </Folder>
-  <Folder Name="/practika/practika20.11/">
-    <Project Path="practika\practika20.11\func.vcxproj" Id="a1201120-2011-4000-8000-000000000020" />
+  <Folder Name="/practice/02-loops/">
+    <Project Path="practice\02-loops\task-01-product\task-01-product.vcxproj" Id="a1061101-0001-4000-8000-000000000001" />
+    <Project Path="practice\02-loops\task-02-password\task-02-password.vcxproj" Id="a1061102-0002-4000-8000-000000000002" />
+    <Project Path="practice\02-loops\task-03-square\task-03-square.vcxproj" Id="a1061103-0003-4000-8000-000000000003" />
+    <Project Path="practice\02-loops\task-04-powers\task-04-powers.vcxproj" Id="a1061104-0004-4000-8000-000000000004" />
+    <Project Path="practice\02-loops\task-05-signs\task-05-signs.vcxproj" Id="a1061105-0005-4000-8000-000000000005" />
+    <Project Path="practice\02-loops\task-06-evens\task-06-evens.vcxproj" Id="a1061106-0006-4000-8000-000000000006" />
+    <Project Path="practice\02-loops\task-07-odd-sum\task-07-odd-sum.vcxproj" Id="a1061107-0007-4000-8000-000000000007" />
+    <Project Path="practice\02-loops\task-08-countdown\task-08-countdown.vcxproj" Id="a1061108-0008-4000-8000-000000000008" />
+    <Project Path="practice\02-loops\task-09-step-seven\task-09-step-seven.vcxproj" Id="a1061109-0009-4000-8000-000000000009" />
+    <Project Path="practice\02-loops\task-10-divisible\task-10-divisible.vcxproj" Id="a1061110-0010-4000-8000-000000000010" />
+    <Project Path="practice\02-loops\task-11-menu\task-11-menu.vcxproj" Id="a1061111-0011-4000-8000-000000000011" />
+    <Project Path="practice\02-loops\task-12-age\task-12-age.vcxproj" Id="a1061112-0012-4000-8000-000000000012" />
+  </Folder>
+  <Folder Name="/practice/03-functions/">
+    <Project Path="practice\03-functions\03-functions.vcxproj" Id="a1201120-2011-4000-8000-000000000020" />
+    <Project Path="practice\03-functions\earlier\earlier.vcxproj" Id="a103e001-0001-4000-8000-000000000103" />
   </Folder>
 </Solution>
