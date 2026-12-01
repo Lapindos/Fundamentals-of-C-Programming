@@ -69,12 +69,12 @@
     <Project Path="homework\04-sequence\04-sequence.vcxproj" Id="a3040001-0001-4000-8000-000000000001" />
   </Folder>
   <Folder Name="/homework/05-overload-enum/">
-    <Project Path="homework\05-overload-enum\task-11-snack\task-11-snack.vcxproj" Id="a3050101-0001-4000-8000-000000000001" />
-    <Project Path="homework\05-overload-enum\task-12-fine\task-12-fine.vcxproj" Id="a3050201-0001-4000-8000-000000000002" />
-    <Project Path="homework\05-overload-enum\task-21-counter\task-21-counter.vcxproj" Id="a3050301-0001-4000-8000-000000000003" />
-    <Project Path="homework\05-overload-enum\task-31-delivery\task-31-delivery.vcxproj" Id="a3050401-0001-4000-8000-000000000004" />
-    <Project Path="homework\05-overload-enum\task-32-mood\task-32-mood.vcxproj" Id="a3050501-0001-4000-8000-000000000005" />
-    <Project Path="homework\05-overload-enum\task-41-cookies\task-41-cookies.vcxproj" Id="a3050601-0001-4000-8000-000000000006" />
-    <Project Path="homework\05-overload-enum\task-42-station\task-42-station.vcxproj" Id="a3050701-0001-4000-8000-000000000007" />
+    <Project Path="homework\05-overload-enum\task-1.1-snack\task-1.1-snack.vcxproj" Id="a3050101-0001-4000-8000-000000000001" />
+    <Project Path="homework\05-overload-enum\task-1.2-fine\task-1.2-fine.vcxproj" Id="a3050201-0001-4000-8000-000000000002" />
+    <Project Path="homework\05-overload-enum\task-2.1-counter\task-2.1-counter.vcxproj" Id="a3050301-0001-4000-8000-000000000003" />
+    <Project Path="homework\05-overload-enum\task-3.1-delivery\task-3.1-delivery.vcxproj" Id="a3050401-0001-4000-8000-000000000004" />
+    <Project Path="homework\05-overload-enum\task-3.2-mood\task-3.2-mood.vcxproj" Id="a3050501-0001-4000-8000-000000000005" />
+    <Project Path="homework\05-overload-enum\task-4.1-cookies\task-4.1-cookies.vcxproj" Id="a3050601-0001-4000-8000-000000000006" />
+    <Project Path="homework\05-overload-enum\task-4.2-station\task-4.2-station.vcxproj" Id="a3050701-0001-4000-8000-000000000007" />
   </Folder>
 </Solution>
