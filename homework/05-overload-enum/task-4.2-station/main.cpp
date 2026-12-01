@@ -1,44 +1,52 @@
 #include <iostream>
-using Code=int;
-enum class Action : int { Launch=1, Snack=3 };
-enum class State : int { Ready=1, Sleep=3 };
-namespace settings{
-constexpr Code firstCode{1};
-constexpr Code secondCode{3};
+
+using Code = int;
+
+enum class Action : int { Launch = 1, Snack = 3 };
+enum class State : int { Ready = 1, Sleep = 3 };
+
+namespace settings {
+    constexpr Code firstCode = 1;
+    constexpr Code secondCode = 3;
 }
-bool isKnown(Code code){
+
+bool isKnown(Code code) {
     return code == settings::firstCode || code == settings::secondCode;
 }
-namespace station{
-void show(Action a){
-    switch (a) {
-    case Action::Launch:
-        std::cout << "Action: Launch\n";
-        break;
-    case Action::Snack:
-        std::cout << "Action: Snack\n";
-        break;
-    default:
-        std::cout << "Unknown code\n";
-        break;
+
+namespace station {
+    void show(Action a) {
+        switch (a) {
+        case Action::Launch:
+            std::cout << "Action: Launch\n";
+            break;
+        case Action::Snack:
+            std::cout << "Action: Snack\n";
+            break;
+        default:
+            std::cout << "Unknown code\n";
+            break;
+        }
+    }
+
+    void show(State s) {
+        switch (s) {
+        case State::Ready:
+            std::cout << "State: Ready\n";
+            break;
+        case State::Sleep:
+            std::cout << "State: Sleep\n";
+            break;
+        default:
+            std::cout << "Unknown code\n";
+            break;
+        }
     }
 }
-void show(State s){
-    switch (s) {
-    case State::Ready:
-        std::cout << "State: Ready\n";
-        break;
-    case State::Sleep:
-        std::cout << "State: Sleep\n";
-        break;
-    default:
-        std::cout << "Unknown code\n";
-        break;
-    }
-}}
-int main(){
-    int mode{};
-    int entered{};
+
+int main() {
+    int mode = 0;
+    int entered = 0;
     if (!(std::cin >> mode >> entered)) {
         std::cout << "Input error\n";
         return 0;
@@ -47,7 +55,7 @@ int main(){
         std::cout << "Unknown mode\n";
         return 0;
     }
-    const Code code{entered};
+    const Code code = entered;
     if (!isKnown(code)) {
         std::cout << "Unknown code\n";
         return 0;
