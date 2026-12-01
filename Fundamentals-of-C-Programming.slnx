@@ -25,4 +25,47 @@
     <Project Path="practice\03-functions\03-functions.vcxproj" Id="a1201120-2011-4000-8000-000000000020" />
     <Project Path="practice\03-functions\earlier\earlier.vcxproj" Id="a103e001-0001-4000-8000-000000000103" />
   </Folder>
+  <Folder Name="/homework/01-variables/">
+    <Project Path="homework\01-variables\task-01-types\task-01-types.vcxproj" Id="a3010101-0001-4000-8000-000000000001" />
+    <Project Path="homework\01-variables\task-02-arithmetic\task-02-arithmetic.vcxproj" Id="a3010201-0001-4000-8000-000000000002" />
+    <Project Path="homework\01-variables\task-03-compare\task-03-compare.vcxproj" Id="a3010301-0001-4000-8000-000000000003" />
+    <Project Path="homework\01-variables\task-04-narrow\task-04-narrow.vcxproj" Id="a3010401-0001-4000-8000-000000000004" />
+    <Project Path="homework\01-variables\task-05-divide\task-05-divide.vcxproj" Id="a3010501-0001-4000-8000-000000000005" />
+    <Project Path="homework\01-variables\task-06-convert\task-06-convert.vcxproj" Id="a3010601-0001-4000-8000-000000000006" />
+  </Folder>
+  <Folder Name="/homework/02-conditions/">
+    <Project Path="homework\02-conditions\task-01-sign\task-01-sign.vcxproj" Id="a3020101-0001-4000-8000-000000000001" />
+    <Project Path="homework\02-conditions\task-02-max\task-02-max.vcxproj" Id="a3020201-0001-4000-8000-000000000002" />
+    <Project Path="homework\02-conditions\task-03-even\task-03-even.vcxproj" Id="a3020301-0001-4000-8000-000000000003" />
+    <Project Path="homework\02-conditions\task-04-grade\task-04-grade.vcxproj" Id="a3020401-0001-4000-8000-000000000004" />
+    <Project Path="homework\02-conditions\task-05-month\task-05-month.vcxproj" Id="a3020501-0001-4000-8000-000000000005" />
+    <Project Path="homework\02-conditions\task-06-letter\task-06-letter.vcxproj" Id="a3020601-0001-4000-8000-000000000006" />
+    <Project Path="homework\02-conditions\task-07-leap\task-07-leap.vcxproj" Id="a3020701-0001-4000-8000-000000000007" />
+    <Project Path="homework\02-conditions\task-08-max3\task-08-max3.vcxproj" Id="a3020801-0001-4000-8000-000000000008" />
+    <Project Path="homework\02-conditions\task-09-divides\task-09-divides.vcxproj" Id="a3020901-0001-4000-8000-000000000009" />
+    <Project Path="homework\02-conditions\task-10-double\task-10-double.vcxproj" Id="a3021001-0001-4000-8000-000000000010" />
+    <Project Path="homework\02-conditions\task-11-weekday\task-11-weekday.vcxproj" Id="a3021101-0001-4000-8000-000000000011" />
+    <Project Path="homework\02-conditions\task-12-calculator\task-12-calculator.vcxproj" Id="a3021201-0001-4000-8000-000000000012" />
+    <Project Path="homework\02-conditions\task-13-discount\task-13-discount.vcxproj" Id="a3021301-0001-4000-8000-000000000013" />
+    <Project Path="homework\02-conditions\task-14-sign-even\task-14-sign-even.vcxproj" Id="a3021401-0001-4000-8000-000000000014" />
+    <Project Path="homework\02-conditions\task-15-signed\task-15-signed.vcxproj" Id="a3021501-0001-4000-8000-000000000015" />
+  </Folder>
+  <Folder Name="/homework/03-loops/">
+    <Project Path="homework\03-loops\task-13-sum100\task-13-sum100.vcxproj" Id="a3031301-0001-4000-8000-000000000013" />
+    <Project Path="homework\03-loops\task-14-first\task-14-first.vcxproj" Id="a3031401-0001-4000-8000-000000000014" />
+    <Project Path="homework\03-loops\task-15-skip\task-15-skip.vcxproj" Id="a3031501-0001-4000-8000-000000000015" />
+    <Project Path="homework\03-loops\task-16-words\task-16-words.vcxproj" Id="a3031601-0001-4000-8000-000000000016" />
+    <Project Path="homework\03-loops\task-17-sum-skip7\task-17-sum-skip7.vcxproj" Id="a3031701-0001-4000-8000-000000000017" />
+    <Project Path="homework\03-loops\task-18-positive-sum\task-18-positive-sum.vcxproj" Id="a3031801-0001-4000-8000-000000000018" />
+    <Project Path="homework\03-loops\task-19-table\task-19-table.vcxproj" Id="a3031901-0001-4000-8000-000000000019" />
+    <Project Path="homework\03-loops\task-20-square\task-20-square.vcxproj" Id="a3032001-0001-4000-8000-000000000020" />
+    <Project Path="homework\03-loops\task-21-triangle\task-21-triangle.vcxproj" Id="a3032101-0001-4000-8000-000000000021" />
+    <Project Path="homework\03-loops\task-22-tree\task-22-tree.vcxproj" Id="a3032201-0001-4000-8000-000000000022" />
+    <Project Path="homework\03-loops\task-23-pair\task-23-pair.vcxproj" Id="a3032301-0001-4000-8000-000000000023" />
+    <Project Path="homework\03-loops\task-24-digit7\task-24-digit7.vcxproj" Id="a3032401-0001-4000-8000-000000000024" />
+    <Project Path="homework\03-loops\task-25-guess\task-25-guess.vcxproj" Id="a3032501-0001-4000-8000-000000000025" />
+  </Folder>
+  <Folder Name="/homework/04-sequence/">
+    <Project Path="homework\04-sequence\04-sequence.vcxproj" Id="a3040001-0001-4000-8000-000000000001" />
+  </Folder>
 </Solution>
