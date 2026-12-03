@@ -7,9 +7,11 @@ int main() {
 
     int x = -1;
     unsigned int y = 1;
+    long long left = x;
+    long long right = y;
     std::cout << std::boolalpha;
     std::cout << "наивно " << (x < y) << "\n";
-    std::cout << "верно " << (static_cast<long long>(x) < static_cast<long long>(y)) << "\n";
+    std::cout << "верно " << (left < right) << "\n";
 
     return 0;
 }

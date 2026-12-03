@@ -1,6 +1,5 @@
 #include <iostream>
 #include <windows.h>
-#include <cmath>
 
 int main() {
     SetConsoleOutputCP(65001);
@@ -22,7 +21,7 @@ int main() {
         std::cout << (a * b) << "\n";
         break;
     case '/':
-        if (std::fabs(b) < 1e-9) {
+        if (b == 0) {
             std::cout << "деление на ноль\n";
         } else {
             std::cout << (a / b) << "\n";

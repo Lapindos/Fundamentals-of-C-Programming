@@ -12,16 +12,35 @@ std::string get_name(std::string line) {
 
 int get_age(std::string line) {
     size_t pos = line.find(',');
-    std::string age_part = line.substr(pos + 1);
-    try {
-        int age = std::stoi(age_part);
-        if (age < 0 || age > 150) {
-            return -1;
-        }
-        return age;
-    } catch (...) {
+    if (pos == std::string::npos) {
         return -1;
     }
+    int i = (int)pos + 1;
+    int length = (int)line.size();
+    while (i < length && line[i] == ' ') {
+        i = i + 1;
+    }
+    if (i >= length) {
+        return -1;
+    }
+    int sign = 1;
+    if (line[i] == '-') {
+        sign = -1;
+        i = i + 1;
+    }
+    if (i >= length || line[i] < '0' || line[i] > '9') {
+        return -1;
+    }
+    int age = 0;
+    while (i < length && line[i] >= '0' && line[i] <= '9') {
+        age = age * 10 + (line[i] - '0');
+        i = i + 1;
+    }
+    age = age * sign;
+    if (age < 0 || age > 150) {
+        return -1;
+    }
+    return age;
 }
 
 bool is_valid(std::string name, int age) {
@@ -59,7 +78,7 @@ void print_report(std::string name, int age) {
 
 void process_user(std::string raw) {
     if (!has_comma(raw)) {
-        std::cerr << "bad line: " << raw << "\n";
+        std::cout << "bad line: " << raw << "\n";
         return;
     }
 
@@ -67,7 +86,7 @@ void process_user(std::string raw) {
     int age = get_age(raw);
 
     if (!is_valid(name, age)) {
-        std::cerr << "invalid user: " << raw << "\n";
+        std::cout << "invalid user: " << raw << "\n";
         return;
     }
 

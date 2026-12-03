@@ -63,7 +63,8 @@ int main() {
         previous = x;
     }
 
-    double average = static_cast<double>(sum) / n;
+    double average = sum;
+    average = average / n;
     std::cout << std::fixed << std::setprecision(2);
     std::cout << "===== ОТЧЁТ =====\n";
     std::cout << "Введено чисел: " << n << "\n";

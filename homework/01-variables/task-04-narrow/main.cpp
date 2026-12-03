@@ -7,8 +7,9 @@ int main() {
 
     int big = 300;
     char narrowed = big;
+    int shown = narrowed;
     std::cout << "big " << big << "\n";
-    std::cout << "narrowed " << static_cast<int>(narrowed) << "\n";
+    std::cout << "narrowed " << shown << "\n";
     std::cout << "sizeof big " << sizeof(big) << "\n";
     std::cout << "sizeof narrowed " << sizeof(narrowed) << "\n";
 

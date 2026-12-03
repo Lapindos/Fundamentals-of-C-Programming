@@ -13,8 +13,10 @@ int main() {
         std::cout << "деление на ноль\n";
         return 0;
     }
+    double exact = a;
+    exact = exact / b;
     std::cout << "целое " << (a / b) << "\n";
-    std::cout << "точное " << (static_cast<double>(a) / b) << "\n";
+    std::cout << "точное " << exact << "\n";
 
     return 0;
 }
