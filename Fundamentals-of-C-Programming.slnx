@@ -25,6 +25,11 @@
     <Project Path="practice\03-functions\03-functions.vcxproj" Id="a1201120-2011-4000-8000-000000000020" />
     <Project Path="practice\03-functions\earlier\earlier.vcxproj" Id="a103e001-0001-4000-8000-000000000103" />
   </Folder>
+  <Folder Name="/practice/04-refactor/">
+    <Project Path="practice\04-refactor\greenhouse-legacy\greenhouse-legacy.vcxproj" Id="a1040001-0001-4000-8000-000000000001" />
+    <Project Path="practice\04-refactor\greenhouse\greenhouse.vcxproj" Id="a1040002-0001-4000-8000-000000000002" />
+    <Project Path="practice\04-refactor\greenhouse-tests\greenhouse-tests.vcxproj" Id="a1040003-0001-4000-8000-000000000003" />
+  </Folder>
   <Folder Name="/homework/01-variables/">
     <Project Path="homework\01-variables\task-01-types\task-01-types.vcxproj" Id="a3010101-0001-4000-8000-000000000001" />
     <Project Path="homework\01-variables\task-02-arithmetic\task-02-arithmetic.vcxproj" Id="a3010201-0001-4000-8000-000000000002" />
