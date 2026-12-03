@@ -9,33 +9,25 @@ int main() {
     int choice;
     do {
         std::cout << "\n1 — квадрат числа\n2 — корень числа\n0 — выход\nВыбор: ";
-        std::cin >> choice;
-
-        if (std::cin.fail()) {
-            std::cin.clear();
-            std::cin.ignore(10000, '\n');
-            choice = -1;
+        if (!(std::cin >> choice)) {
+            std::cout << "Некорректно\n";
+            return 0;
         }
 
         if (choice == 1) {
-            double x;
+            double x = 0;
             std::cout << "Число: ";
-            std::cin >> x;
-            if (std::cin.fail()) {
-                std::cin.clear();
-                std::cin.ignore(10000, '\n');
+            if (!(std::cin >> x)) {
                 std::cout << "Некорректно\n";
-            } else {
-                std::cout << "Квадрат: " << x * x << "\n";
+                break;
             }
+            std::cout << "Квадрат: " << x * x << "\n";
         } else if (choice == 2) {
-            double x;
+            double x = 0;
             std::cout << "Число: ";
-            std::cin >> x;
-            if (std::cin.fail()) {
-                std::cin.clear();
-                std::cin.ignore(10000, '\n');
+            if (!(std::cin >> x)) {
                 std::cout << "Некорректно\n";
+                break;
             } else if (x < 0) {
                 std::cout << "Корень из отрицательного числа не существует\n";
             } else {
